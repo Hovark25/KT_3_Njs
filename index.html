@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>websocket chat</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="wrap">
+      <header class="top">
+        <div class="join">
+          <input id="name" placeholder="имя" />
+          <input id="color" type="color" value="#000000" title="цвет сообщений" />
+          <button id="joinBtn">join</button>
+        </div>
+
+        <div class="dm">
+          <select id="userSelect">
+            <option value="">всем</option>
+          </select>
+        </div>
+      </header>
+
+      <main class="main">
+        <div id="chat" class="chat"></div>
+        <aside class="aside">
+          <div class="asideTitle">пользователи</div>
+          <ul id="users" class="users"></ul>
+        </aside>
+      </main>
+
+      <footer class="bottom">
+        <input id="msg" placeholder="сообщение..." />
+        <button id="sendBtn">send</button>
+      </footer>
+    </div>
+
+    <script type="module" src="./client.js"></script>
+  </body>
+</html>
